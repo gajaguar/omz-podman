@@ -63,7 +63,7 @@ The full list is in [`podman.plugin.zsh`](podman.plugin.zsh).
 - `pmset` is a macOS binary, so `podman machine set` is `pmachineset`.
 - Compose and container share the letter `c`, so compose is `pco*`.
 - Pod and top-level share `pp*`, so pod is `ppod*`.
-- `pvcreate` is an LVM binary on Linux, so `podman volume create` is `pvolumecreate`.
+- `pvcreate` is an LVM binary on Linux, so `podman volume create` is `pvolcreate`.
 - `podman system reset` is absent from the macOS remote client: no alias.
 
 ## Contributing

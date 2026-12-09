@@ -104,7 +104,7 @@ psprune
 ptop
 pvinspect
 pvls
-pvolumecreate
+pvolcreate
 pvprune
 pvrm
 pxit
