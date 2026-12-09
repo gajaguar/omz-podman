@@ -65,7 +65,7 @@ alias piprunea='podman image prune --all'
 # volume
 alias pvls='podman volume ls'
 alias pvinspect='podman volume inspect'
-alias pvcreate='podman volume create'
+alias pvolumecreate='podman volume create'
 alias pvrm='podman volume rm'
 alias 'pvrm!'='podman volume rm --force'
 alias pvprune='podman volume prune'
